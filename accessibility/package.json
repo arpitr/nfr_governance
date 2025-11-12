@@ -1,0 +1,25 @@
+{
+  "name": "wcag-task-runner",
+  "version": "1.0.0",
+  "description": "WCAG 2.0 AA accessibility testing task runner using Pa11y",
+  "main": "wcag-runner.js",
+  "scripts": {
+    "start": "node wcag-runner.js",
+    "test": "node wcag-runner.js"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "testing",
+    "pa11y"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pa11y": "^6.2.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
