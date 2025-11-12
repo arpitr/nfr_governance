@@ -1,0 +1,5 @@
+# GitHub Actions
+- name: SEO Test
+  run: node cli-seo-test.js https://yoursite.com --threshold=80
+  env:
+    PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}

@@ -1,0 +1,16 @@
+{
+  "name": "seo-test-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to test SEO using Google PageSpeed API",
+  "main": "cli-seo-test.js",
+  "bin": {
+    "seo-test": "./cli-seo-test.js"
+  },
+  "scripts": {
+    "test": "node cli-seo-test.js",
+    "test:example": "node cli-seo-test.js https://example.com"
+  },
+  "keywords": ["seo", "pagespeed", "lighthouse", "cli", "testing"],
+  "author": "",
+  "license": "MIT"
+}
